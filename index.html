@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRACTICE ACTIVITY</title>
+    <style>
+        body{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background: rgb(234, 226, 218);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        form{
+            background-color: rgb(249, 249, 249);
+            padding: 30px 25px;
+            border-radius: 10px;
+            width: 320px
+        }
+
+        label{
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold; 
+        }
+
+        .form-control{
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc; 
+            border-radius: 6px; 
+            box-sizing: border-box;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            border-radius: 6px;
+            background-color: #28a745;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+
+    </style>
+</head>
+
+<body>
+        <form>
+            <div> Basic Calculator 2.0 </div>
+            <br>
+            <label>Enter First Number</label>
+            <input type="number" class="form-control" id="num1" placeholder="input any number from 0 to 100">
+            <br>
+            <br>
+            <label>Enter Second Number</label>
+            <input type="number" class="form-control" id="num2" placeholder="input any decimal number from 0">
+            <br>
+            <br>
+            <button type="button" class="btn btn-success" onclick="emeraldplus()" id="button"> Click for Answer</button>
+        </form>
+
+        <script>
+            function emeraldplus() {
+                let em1 = document.getElementById("num1").value;
+                let em2 = document.getElementById("num2").value;
+                let ops = Number(em1) - Number(em2);
+
+                window.alert("The difference is " - ops); 
+            }
+        </script>
+</body>
+</html>
